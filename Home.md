@@ -10,5 +10,12 @@ All technologies I used in this project are:
   - Projects
   - Backing projects and reward (Pledges)
 
+**Future Feature**
+- These are list of future feature that are coming:
+  - Comments
+  - Likes
+  - Search
+  - User Profile
+
 **Contact Info:** 
 nednguyen1110@gmail.com
