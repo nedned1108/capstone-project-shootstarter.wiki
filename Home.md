@@ -3,7 +3,7 @@ This is a small project which is a clone of Kickstarter website, I worked on thi
 
 All technologies I used in this project are:
  - Backend: Python, Flask Server
- - Frontend: HTML, CSS, React, Redux, JavaScript, Postgres
+ - Frontend: HTML, CSS, React, Redux, JavaScript
 
 **Major Feature**
 - There are 2 major features right now which have full CRUD (Create, Read, Update, Delete) in this project:
