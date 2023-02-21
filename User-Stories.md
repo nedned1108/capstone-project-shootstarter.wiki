@@ -44,13 +44,13 @@
  - As a logged in user and owner of the project, I want to be able to delete my project.
    - When I'm on the /projects/:id page:
       - I can click on delete button to remove my project.
+      - All pledges which are associated with the projects will be deleted along with the projects
 
 # 🎖️ Pledges
 ## Create pledges
  - As a logged in user and owner of the project, I want to be able to create pledges for my project.
    - When I'm on the /projects/:id page:
       - I can click on add pledges button to create pledges for my project.
-      - All pledges which are associated with the projects will be deleted along with the projects
 
 ## View pledges
  - As a logged in and logged out user, I want to be able to view pledges of the project.
