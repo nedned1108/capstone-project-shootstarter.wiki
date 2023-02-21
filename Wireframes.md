@@ -12,4 +12,5 @@
 ![shootstarter-project-page-bottom](https://user-images.githubusercontent.com/112263162/220214522-e9c5eba2-f450-4df2-a14b-a1ff332516a6.png)
 
 # Pledge page
-![shootstarter-pledge-page](https://user-images.githubusercontent.com/112263162/220214564-dac3e1a9-7ffb-4cbc-90ef-039d3605ead2.png)
+![image](https://user-images.githubusercontent.com/112263162/220437028-cdfb0568-0b70-4c01-b761-01e7708e2fc7.png)
+
