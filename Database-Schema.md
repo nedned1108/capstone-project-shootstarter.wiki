@@ -1,4 +1,5 @@
 # Shootstarter Schema
 
-![image](https://user-images.githubusercontent.com/112263162/220219838-f89ba9c3-7205-4706-b9d4-5ede4a420565.png)
+![image](https://user-images.githubusercontent.com/112263162/220489149-64b6b687-7d75-40a7-9c90-0183290d62de.png)
+
 
