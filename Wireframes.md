@@ -14,3 +14,7 @@
 # Pledge page
 ![image](https://user-images.githubusercontent.com/112263162/220437028-cdfb0568-0b70-4c01-b761-01e7708e2fc7.png)
 
+# Comment Section
+![image](https://user-images.githubusercontent.com/112263162/222576690-707f90cd-9f46-4b31-a070-69cef5e9f747.png)
+
+
