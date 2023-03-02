@@ -9,10 +9,11 @@ All technologies I used in this project are:
 - There are 2 major features right now which have full CRUD (Create, Read, Update, Delete) in this project:
   - Projects
   - Backing projects and reward (Pledges)
+  - Comments
 
 **Future Feature**
 - These are list of future feature that are coming:
-  - Comments
+  - Payment Methods
   - Likes
   - Search
   - User Profile
