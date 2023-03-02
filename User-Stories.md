@@ -37,38 +37,86 @@
 
 ## Update Projects
  - As a logged in user and owner of the project, I want to be able to update my project.
-   - When I'm on the /projects/:id page:
+   - When I'm on the /project/:id page:
       - I can access a modal form to edit and update my project.
+      - I can access a modal form to add more images to my project.
 
 ## Delete Projects
  - As a logged in user and owner of the project, I want to be able to delete my project.
-   - When I'm on the /projects/:id page:
+   - When I'm on the /project/:id page:
       - I can click on delete button to remove my project.
       - All pledges which are associated with the projects will be deleted along with the projects
 
 # 🎖️ Pledges
-## Create pledges
+## Create Pledges
  - As a logged in user and owner of the project, I want to be able to create pledges for my project.
-   - When I'm on the /projects/:id page:
+   - When I'm on the /project/:id page:
       - I can click on add pledges button to create pledges for my project.
 
-## View pledges
+## View Pledges
  - As a logged in and logged out user, I want to be able to view pledges of the project.
-   - When I'm on the /projects/:id/pledges page:
+   - When I'm on the /project/:id/pledge page:
       - I can view the pledges of the project.
- - As a logged in user and not owner of the project, I want to be able to back the project by adding pledges to my list.
-   - When I'm on the /projects/:id/pledges page:
-      - I can add the pledges of the project to my list.
 
-## Update pledges
+## Update Pledges
  - As a logged in user and owner of the project, I want to be able to update/edit pledges of the project.
-   - When I'm on the /projects/:id/pledges page:
+   - When I'm on the /project/:id/pledge page:
       - I can update/edit the pledges of the project.
 
-## Delete pledges
+## Delete Pledges
  - As a logged in user and owner of the project, I want to be able to delete pledges of the project.
-   - When I'm on the /projects/:id/pledges page:
+   - When I'm on the /project/:id/pledge page:
       - I can delete the pledges of the project.
- - As a logged in user and not owner of the project, I want to be able to delete/remove pledges from my list.
-   - When I'm on the /projects/:id/pledges page:
-      - I can remove the pledges from my list.
+
+## Choose Pledges
+ - As a logged in user and not owner of the project, I want to be able to back the project by adding pledges to my list.
+   - When I'm on the /project/:id/pledge page:
+      - I can choose the pledges of the project and view it in my list.
+
+# 💬 Comments
+## Create Comments
+ - As a logged in user and not owner of the project, I want to be able to write comments the project.
+   - When I'm on the /project/:id page:
+      - I can click on add comments button to add a comment to the project.
+
+## View Comments
+ - As a logged in and logged out user, I want to be able to view all comments of the project.
+   - When I'm on the /project/:id page:
+      - I can view all comments of the project.
+
+## Update Comments
+ - As a logged in user and not owner of the project, I want to be able to update my comments.
+   - When I'm on the /project/:id page:
+      - I can update/edit my comments.
+
+## Delete Comments
+ - As a logged in user and not owner of the project, I want to be able to delete my comments.
+   - When I'm on the /project/:id page:
+      - I can delete/remove my comments.
+
+# 💳 Payment Methods
+## Create Payment Methods
+ - As a logged in user, I want to be able to add payment methods to my wallet.
+   - When I'm on the / page:
+      - I can click on my wallet button to open my wallet.
+      - I can click on add payment methods to add cards to my wallet.
+
+## View Payment Methods
+ - As a logged in user, I want to be able to view all payment methods in my wallet.
+   - When I'm on the / page:
+      - I can click on my wallet button to open my wallet and view all my payment methods.
+
+## Update Payment Methods
+ - As a logged in user, I want to be able to update payment methods in my wallet.
+   - When I'm on the / page:
+      - I can click on my wallet button to open my wallet and update my payment methods.
+
+## Delete Payment Methods
+ - As a logged in user, I want to be able to delete payment methods in my wallet.
+   - When I'm on the / page:
+      - I can click on my wallet button to open my wallet and delete my payment methods.
+
+## Use Payment Methods
+ - As a logged in user, I want to be able to use payment methods in my wallet to make a payment for my pledges/rewards.
+   - When I'm on the /project/:id/pledge page:
+      - I can use payment methods in my wallet to make a payment for the pledge I choose.
